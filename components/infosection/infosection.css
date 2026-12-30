@@ -1,0 +1,11 @@
+.info-section-container {
+    display: flex;
+}
+
+.catering-card {
+    flex: 1;
+}
+
+.visit-card {
+    flex: 1;
+}

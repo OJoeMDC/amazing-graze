@@ -1,0 +1,28 @@
+.hero-card-container {
+    display: flex;
+    flex-direction: row;
+}
+.hero-contents {
+    flex: 1;
+}
+
+.hero-photo-container {
+    flex: 1;
+}
+
+.hero-footer {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-footer-buttons {
+    display: flex;
+}
+
+.hero-footer-details {
+    display: flex;
+}
+
+.hero-photo {
+    width: 100%;
+}

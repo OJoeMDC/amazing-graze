@@ -4,7 +4,7 @@ export default function Herocard() {
     return (
         <div className='hero-card-container'>
             <div className='hero-contents'>
-                <div className='hero-floater pink'><p className='hero-floater-text'>Ponca City</p></div>
+                <div className='pill pink'><p className='hero-floater-text'>Ponca City</p></div>
                 <div className='hero-header-container'>
                     <h1 className='hero-header'>Bright little treats, <span className='highlight-text highlight-hero'>beautifully</span> arranged.</h1>
                 </div>
@@ -22,9 +22,9 @@ export default function Herocard() {
                     </div>
 
                     <div className='hero-footer-details'>
-                        <p>Rating on Google</p>
-                        <p>Hours we are open</p>
-                        <p>Street Address</p>
+                        <p className='pill footer-detail'>Rating on Google</p>
+                        <p className='pill footer-detail'>Hours we are open</p>
+                        <p className='pill footer-detail'>Street Address</p>
                     </div>
                 </div>
             </div>

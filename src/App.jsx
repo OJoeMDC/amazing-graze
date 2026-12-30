@@ -3,6 +3,7 @@ import Navbar from '../components/navbar/navbar';
 import Herocard from '../components/hero-card/hero_card';
 import Inventory from '../components/inventory/inventory';
 import Infosection from '../components/infosection/infosection';
+import Footer from '../components/page_footer/page_footer';
 
 function App() {
 
@@ -12,6 +13,7 @@ function App() {
       <Herocard />
       <Inventory />
       <Infosection />
+      <Footer />
     </div>
   )
 }

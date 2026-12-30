@@ -1,11 +1,59 @@
 .info-section-container {
     display: flex;
+    gap: 12px;
 }
 
 .catering-card {
-    flex: 1;
+    flex: 1.75;
+    background: var(--sky);
+    border-radius: var(--radius-card);
+    padding: 24px;
 }
 
 .visit-card {
-    flex: 1;
+    flex: 1.25;
+    background: var(--blush);
+    border-radius: var(--radius-card);
+    padding: 24px;
+}
+
+.info-card-tag {
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+.info-card-title {
+    font-size: 35px;
+    font-weight: 600;
+}
+
+.pill-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.catering-tag {
+    margin: 0;
+    padding: 10px 16px;
+    white-space: nowrap;
+    font-weight: 600;
+    font-size: 14px;
+    background: white;
+    border-radius: 999;
+}
+
+.visit-info-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.visit-info {
+    display: flex;
+    justify-content: space-between;
+    border-radius: var(--radius-card);
+    background: white;
+    padding: 12px;
 }

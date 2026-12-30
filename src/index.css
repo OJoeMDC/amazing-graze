@@ -1,0 +1,52 @@
+:root {
+  /* Backgrounds */
+  --sky: #B9DDF7;          /* hero background */
+  --pale-blue: #D9ECFB;    /* blue shop cards */
+  --powder: #CFE6FA;       /* catering card */
+  --blush: #FFD0E0;        /* pink shop cards, pills */
+  --blush-visit: #FFD3E2;  /* visit card */
+  --white: #FFFFFF;
+
+  /* Text and buttons */
+  --navy: #172A4A;         /* headings, dark buttons */
+  --navy-2: #2C4066;       /* body copy on pastels */
+  --ink: #1F2A44;          /* nav text */
+  --ink-plum: #2B2233;     /* bottom band text, visit button */
+  --muted: #52617C;
+  --muted-plum: #5E5468;
+
+  /* Accents */
+  --rose: #C73A72;         /* italic "beautifully", focus outlines */
+  --rose-nav: #C4356E;     /* logo tagline */
+
+  --font-logo: "Bodoni Moda", "Bodoni MT", Didot, Georgia, serif;
+  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+}
+
+* {box-sizing: border-box;
+    border: 1px solid red;
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+.highlight-text {
+  color: var(--rose-nav);
+}
+
+.btn {
+    border-radius: 45px;
+    padding: 12px;
+    font-family: var(--font-body);
+}
+
+.btn:hover {
+  cursor: pointer;
+}
+
+.call {
+    background: var(--navy);
+    color: white;
+}

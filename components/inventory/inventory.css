@@ -65,3 +65,10 @@
 .inventory-tag {
     background: white;
 }
+
+@media screen and (max-width: 768px) {
+    .inventory-card-grid {
+        grid-template-columns: 1fr;
+    }
+    
+}

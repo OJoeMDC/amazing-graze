@@ -57,3 +57,10 @@
     background: white;
     padding: 12px;
 }
+
+@media screen and (max-width:768px) {
+    .info-section-container {
+        display: flex;
+        flex-direction: column;
+    }
+}

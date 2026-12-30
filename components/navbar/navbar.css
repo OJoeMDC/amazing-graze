@@ -61,3 +61,32 @@
     align-items: center;
     flex: 1;
 }
+
+.mobile-navbar,
+.mobile-menu {
+    display: none;
+}
+
+
+@media screen and (max-width: 768px) {
+    .navbar-container {
+        display: none;
+    }
+
+    .mobile-navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .mobile-menu {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .mobile-menu .btn {
+        background: var(--navy-2);
+        color: white;
+    }
+}

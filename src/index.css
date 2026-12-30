@@ -27,9 +27,15 @@
   --radius-panel: 36px;
 }
 
-/* * {box-sizing: border-box;
-    border: 1px solid red;
-} */
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
 
 body {
   font-family: var(--font-body);
@@ -83,4 +89,23 @@ h1, h3, h4, h5, h6 {
 
 .pill p {
     margin: 0;
+}
+
+
+@media screen and (max-width: 768px) {
+
+html,
+body,
+#root {
+    width: 100%;
+    margin: 0;
+    padding: 4px;
+}
+
+  .btn {
+    padding: 12px;
+    width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+  }
 }

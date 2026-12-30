@@ -79,6 +79,14 @@
         align-items: center;
     }
 
+     .hamburger {
+        background: none;
+        border: none;
+        font-size: 28px;
+        color: var(--navy);
+        cursor: pointer;
+    }
+
     .mobile-menu {
         display: flex;
         flex-direction: column;
@@ -86,6 +94,7 @@
     }
 
     .mobile-menu .btn {
+        margin-top: 16px;
         background: var(--navy-2);
         color: white;
     }

@@ -70,5 +70,13 @@
     .inventory-card-grid {
         grid-template-columns: 1fr;
     }
+
+    .inventory-card:nth-child(odd) {
+        background: var(--sky);
+    }
+
+    .inventory-card:nth-child(even) {
+        background: var(--blush);
+    }
     
 }

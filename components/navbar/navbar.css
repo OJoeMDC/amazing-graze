@@ -1,0 +1,36 @@
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar-logo-container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.logo-desc-container {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.logo-desc-container > * + *::before {
+    content: "•";
+    margin-right: 12px;
+
+}
+
+.navbar-link-list {
+    display: flex;
+    gap: 24px;
+    justify-content: left;
+    flex: 1;
+}
+
+.navbar-cta-container {
+    display: flex;
+    gap: 24px;
+    justify-content: right;
+    flex: 1;
+}

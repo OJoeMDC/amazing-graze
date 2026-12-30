@@ -24,14 +24,14 @@ export default function Navbar() {
 
             <div className='navbar-cta-container'>
                 <p className='navbar-link'>Visit</p>
-                <p className='btn call navbar-link'>Call (555) 555-5555</p>
+                <p className='btn call navbar-link'>Call (580) 747 - 2666</p>
             </div>
         </div>
 
         <div className="mobile-navbar">
                 <div className='navbar-logo-container'>
                 <div className='navbar-title'>
-                    <h2 className='navbar-logo'>Amazing Graze Logo</h2>
+                    <h2 className='navbar-logo'>Amazing Graze</h2>
                 </div>
                 <div className='logo-desc-container highlight-text'>
                     <p className='logo-desc'>Cookies & Charcuterie</p>

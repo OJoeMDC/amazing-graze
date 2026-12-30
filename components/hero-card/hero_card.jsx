@@ -17,14 +17,14 @@ export default function Herocard() {
 
                 <div className='hero-footer'>
                     <div className='hero-footer-buttons'>
-                        <p className='btn call'>Call (555) 555 - 5555</p>
+                        <p className='btn call'>Call (580) 747 - 2666</p>
                         <p className='btn pink'>Plan catering</p>
                     </div>
 
                     <div className='hero-footer-details'>
-                        <p className='pill footer-detail'>Rating on Google</p>
-                        <p className='pill footer-detail'>Hours we are open</p>
-                        <p className='pill footer-detail'>Street Address</p>
+                        <p className='pill footer-detail'>5.0 on Google · 7 Reviews</p>
+                        <p className='pill footer-detail'>Mon - Fri 11am - 6pm</p>
+                        <p className='pill footer-detail'>1904 Jane St</p>
                     </div>
                 </div>
             </div>

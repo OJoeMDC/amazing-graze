@@ -14,7 +14,7 @@ export default function Navbar() {
 
             <div className='navbar-logo-container'>
                 <div className='navbar-title'>
-                    <h2 className='navbar-logo'>Amazing Graze Logo</h2>
+                    <h2 className='navbar-logo'>Amazing Graze</h2>
                 </div>
                 <div className='logo-desc-container highlight-text'>
                     <p className='logo-desc'>Cookies & Charcuterie</p>

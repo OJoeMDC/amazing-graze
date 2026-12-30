@@ -17,7 +17,7 @@ function App() {
 
        <a className="pill mockup-credit" href="https://osceolapages.com" target="_blank" rel="noopener">
                 Mockup by <strong>OsceolaPages</strong> · (580) 557-0244
-            </a>
+        </a>
     </div>
   )
 }

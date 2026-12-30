@@ -16,7 +16,7 @@ export default function Navbar() {
                 </div>
             </div>
             <div className='navbar-cta-container'>
-                <p classNaame='navbar-link'>Visit</p>
+                <p className='navbar-link'>Visit</p>
                 <p className='navbar-call'>Call 555-555-5555</p>
             </div>
         </div>

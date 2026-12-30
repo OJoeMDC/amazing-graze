@@ -1,11 +1,17 @@
 .navbar-container {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+}
+
+* {
+    border: 1px solid red;
 }
 
 .navbar-logo-container {
     display: flex;
     flex-direction: column;
+    align-items: center;
     flex: 1;
 }
 
@@ -26,6 +32,11 @@
     gap: 24px;
     justify-content: left;
     flex: 1;
+}
+
+.navbar-link,
+.navbar-call {
+    height: fit-content;
 }
 
 .navbar-cta-container {
